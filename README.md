@@ -162,8 +162,8 @@ between each one.
 | Group | Tools |
 |---|---|
 | **Perception** | `perceive_screen` `read_screen` `get_screenshot` `get_device_status` `watch_device_events` `request_screen_capture_permission` |
-| **Gestures** | `tap` `double_tap` `long_press` `swipe` `scroll_up` `scroll_down` `scroll_left` `scroll_right` `scroll_to` `scroll_to_element` |
-| **Input** | `type_text` `press_enter` `tap_text` |
+| **Gestures** | `tap` `double_tap` `long_press` `swipe` `scroll_up` `scroll_down` `scroll_left` `scroll_right` `scroll_to` |
+| **Input** | `type_text` `press_enter` |
 | **Navigation** | `press_home` `press_back` `open_recent_apps` `launch_app` `lookup_app` |
 | **Browser** | `browser_open` `browser_read` `browser_act` `browser_extract` `browser_find` `browser_wait` `browser_screenshot` `browser_tabs` `browser_upload` `browser_handoff` `browser_close` |
 | **Notifications** | `read_notifications` `notification_action` `dismiss_notification` |
